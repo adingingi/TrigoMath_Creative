@@ -1,0 +1,370 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Teorema Pythagoras | TrigoMath Creative</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="css/style.css"><script defer src="js/app.js"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script></head><body>
+<header><div class="bar"><a class="brand" href="#beranda"><img alt="" src="assets/logo.svg">TrigoMath Creative</a><button class="menu-switch" type="button" aria-expanded="false" aria-controls="lesson-nav">Menu</button></div></header>
+<div class="lesson-layout"><aside id="lesson-nav"><nav class="side-nav" aria-label="Menu pembelajaran">
+<a href="#beranda">Home</a>
+<details id="topic-menu"><summary>Materi Trigonometri</summary><div class="sub-nav">
+<a href="#trigonometri">Konsep Trigonometri</a>
+<a href="#tripel">Tripel Pythagoras</a>
+<a href="#istimewa">Segitiga Istimewa</a>
+<a href="#penerapan">Penerapan Konsep Trigonometri</a>
+</div></details>
+<a href="#lkpd">LKPD</a>
+<a href="#latihan">Latihan Soal</a>
+<a href="#ujian">Ujian Akhir</a></nav></aside><main><section id="beranda"><div class="hero"><div><p class="eyebrow">Matematika &nbsp; / &nbsp; Kelas VIII</p><h1>Teorema<br><em>Pythagoras</em></h1><p class="intro">Bagaimana cara menentukan panjang sisi miring tanpa mengukurnya? Temukan jawabannya lewat segitiga siku-siku.</p><a class="btn" href="#materi">Mulai belajar</a></div><figure class="board"><figcaption>Sketsa geometri <span>Segitiga siku-siku</span></figcaption><svg viewBox="0 0 380 225" role="img" aria-label="Segitiga siku-siku dengan alas 4 cm, tinggi 3 cm, dan sisi miring 5 cm"><path d="M83 33V183H283Z" fill="#b1a4ff" fill-opacity=".26" stroke="#e8e3ff" stroke-width="3"/><path d="M83 166h17v17" fill="none" stroke="#b9f1ce" stroke-width="2"/><g fill="#fff" font-size="18" font-family="sans-serif"><text x="27" y="115">3 cm</text><text x="160" y="211">4 cm</text><text x="191" y="94" transform="rotate(36.87 191 94)">5 cm</text></g><g fill="#c3f7cd"><circle cx="83" cy="33" r="4"/><circle cx="83" cy="183" r="4"/><circle cx="283" cy="183" r="4"/></g></svg><div class="formula">3² + 4² = 5²</div></figure></div>
+<h2>Jalur belajar</h2><div class="cards" id="cards"></div></section>
+<section hidden id="peta"><p class="eyebrow">Peta konsep</p><h1>Dari sudut ke rumus</h1><div class="paper"><h2>Segitiga siku-siku</h2><p>Temukan sudut 90°. Kedua sisi yang membentuk sudut itu adalah kaki segitiga. Sisi di hadapannya adalah hipotenusa, yaitu sisi terpanjang.</p><h3>Hubungan luas</h3><p>Buat persegi pada setiap sisi. Jumlah luas persegi pada kedua kaki sama dengan luas persegi pada hipotenusa. Jika kedua kaki memiliki panjang a dan b, serta hipotenusa memiliki panjang c, maka <b>a² + b² = c²</b>.</p><h3>Dua cara memakai hubungan yang sama</h3><p>Jika kamu mencari sisi miring, jumlahkan kuadrat kedua kaki. Jika kamu mencari satu kaki, kurangi kuadrat hipotenusa dengan kuadrat kaki yang sudah kamu ketahui. Ambil akar kuadrat positif untuk memperoleh panjang.</p><a class="btn" href="#materi">Coba pada segitiga</a></div></section>
+<section hidden id="materi"><p class="eyebrow">Materi &amp; eksplorasi</p><h1>Selidiki panjang sisi</h1><p>Geser panjang kedua kaki. Amati bentuk segitiga dan jumlah luas kedua persegi pada kakinya.</p><div class="lab paper"><div><h2>Segitiga percobaan</h2><label for="a">Kaki a <output id="oa"></output></label><input id="a" type="range" min="1" max="12" value="3"><label for="b">Kaki b <output id="ob"></output></label><input id="b" type="range" min="1" max="12" value="4"><p id="calc"></p></div><div class="plot"><svg id="plot" viewBox="0 0 320 240" role="img" aria-label="Diagram segitiga percobaan"><path id="triangle" fill="#d5ceff" stroke="#594899" stroke-width="3"/><path d="M42 186h9v9" fill="none" stroke="#594899"/><g font-size="16" font-family="sans-serif" fill="#362655"><text id="la">a</text><text id="lb">b</text><text id="lc">c</text></g></svg></div></div><div class="paper"><h2>Eksplorasi pecahan</h2><p>Pada segitiga 3, 4, dan 5 cm, kedua kaki masing-masing berukuran 3/5 dan 4/5 dari panjang sisi miring. Gunakan penggeser untuk membandingkan bagian dari satu satuan.</p><div class="fraction-grid"><div><h3>Pecahan A</h3><label for="numA">Pembilang</label><input type="range" id="numA" min="0" max="12" value="3"><label for="denA">Penyebut</label><input type="range" id="denA" min="1" max="12" value="5"><output id="valueA"></output></div><div><h3>Pecahan B</h3><label for="numB">Pembilang</label><input type="range" id="numB" min="0" max="12" value="4"><label for="denB">Penyebut</label><input type="range" id="denB" min="1" max="12" value="5"><output id="valueB"></output></div></div><p id="comparison"></p><label for="operator">Operasi pecahan</label><select id="operator"><option value="+">Penjumlahan</option><option value="−">Pengurangan</option><option value="×">Perkalian</option><option value="÷">Pembagian</option></select><p id="result" aria-live="polite"></p></div><div class="paper"><h2>Contoh penerapan</h2><p>Sebuah tangga sepanjang 10 m bersandar pada dinding yang tegak lurus terhadap lantai. Kaki tangga berjarak 6 m dari dinding. Berapa tinggi ujung tangga?</p><details><summary>Lihat langkah penyelesaian</summary><p>Tangga menjadi sisi miring karena berhadapan dengan sudut siku-siku. Tinggi kuadrat = 10² − 6² = 64 m². Jadi, ujung tangga mencapai tinggi √64 = <b>8 m</b>.</p></details><a class="btn" href="#latihan">Kerjakan latihan</a></div></section>
+<section hidden id="latihan"><p class="eyebrow">Latihan mandiri</p><h1>Uji pemahamanmu</h1><div class="paper" id="quiz"></div></section>
+<section hidden id="refleksi"><p class="eyebrow">Refleksi</p><h1>Catatan belajarku</h1><div class="paper"><label for="note">Bagaimana kamu mengenali sisi miring? Berikan satu contoh saat kamu perlu memakai Teorema Pythagoras.</label><textarea id="note" rows="5"></textarea><p>Catatan ini hanya tersimpan di peramban pada perangkatmu.</p><button id="save">Simpan refleksi</button><p role="status" id="status"></p></div></section>
+<section hidden id="trigonometri"><h1>Konsep Trigonometri</h1><div class="paper"><h2>Mengenal sinus, kosinus, dan tangen</h2><p>Bayangkan segitiga ABC dengan sudut siku-siku di B. Panjang AB = 4 cm, BC = 3 cm, dan AC = 5 cm. Gunakan sudut A sebagai acuan. BC berada di depan sudut A. AB merupakan kaki yang bersebelahan dengan sudut A. AC merupakan sisi miring.</p><ul><li>sin A = depan / miring = 3/5</li><li>cos A = samping / miring = 4/5</li><li>tan A = depan / samping = 3/4</li></ul><details><summary>Bagaimana jika kamu memakai sudut C?</summary><p>AB kini menjadi sisi depan dan BC menjadi sisi samping. Jadi, sin C = 4/5, cos C = 3/5, dan tan C = 4/3. AC tetap menjadi sisi miring.</p></details><a class="btn" href="#ujian">Buka Ujian Akhir</a></div></section>
+<section hidden id="tripel"><h1>Tripel Pythagoras</h1><div class="paper"><p>Tiga bilangan bulat positif membentuk tripel Pythagoras jika jumlah kuadrat dua bilangan yang lebih kecil sama dengan kuadrat bilangan terbesar. Contohnya, 5, 12, dan 13 memenuhi 5² + 12² = 25 + 144 = 169 = 13².</p><h2>Dari panjang sisi ke perbandingan</h2><p>Jika sisi depan sudut A memiliki panjang 5 cm dan sisi sampingnya 12 cm, maka tan A = 5/12. Gandakan semua sisi menjadi 10, 24, dan 26 cm. Apa yang terjadi pada nilai tan A?</p><details><summary>Periksa alasanmu</summary><p>Nilainya tetap karena 10/24 = 5/12. Kedua segitiga sebangun dan memiliki sudut yang sama besar.</p></details></div></section>
+<section hidden id="istimewa"><h1>Segitiga Istimewa</h1><div class="paper"><h2>Sudut 45°, 45°, dan 90°</h2><p>Kedua kaki sama panjang. Jika masing-masing kaki memiliki panjang 1 satuan, sisi miringnya memiliki panjang √2 satuan. Jadi, tan 45° = 1 dan sin 45° = cos 45° = 1/√2.</p><h2>Sudut 30°, 60°, dan 90°</h2><p>Sisi di depan sudut 30°, 60°, dan 90° berturut-turut memiliki perbandingan 1 : √3 : 2. Jika sisi miringnya 10 cm, berapa panjang kedua kakinya?</p><details><summary>Lihat penyelesaian</summary><p>Faktor skalanya 10 ÷ 2 = 5. Sisi di depan 30° memiliki panjang 5 cm, sedangkan sisi di depan 60° memiliki panjang 5√3 cm.</p></details></div></section>
+<section hidden id="penerapan"><h1>Penerapan Konsep Trigonometri</h1><div class="paper"><h2>Mengukur tinggi tiang</h2><p>Nina berdiri di tanah datar sejauh 8 m dari kaki tiang vertikal. Dari garis mendatar setinggi matanya, ia melihat puncak tiang pada sudut elevasi 45°. Tinggi mata Nina 1,5 m. Berapa tinggi tiang?</p><details><summary>Telusuri langkahnya</summary><p>Ambil tinggi dari mata ke puncak tiang sebagai sisi depan dan jarak 8 m sebagai sisi samping. Karena tan 45° = 1, selisih tinggi = 8 × 1 = 8 m. Tambahkan tinggi mata Nina. Tinggi tiang = 8 + 1,5 = <strong>9,5 m</strong>.</p></details><a class="btn" href="#lkpd">Buka LKPD</a></div></section>
+<section hidden id="ujian"><h1>Ujian Akhir</h1><div class="paper"><p>Jawab ketiga soal, lalu periksa nilaimu.</p><form id="exam"><fieldset><legend>1. Kedua kaki segitiga siku-siku memiliki panjang 8 cm dan 15 cm. Berapa panjang sisi miringnya?</legend><label class="choice"><input required type="radio" name="q1" value="17">17 cm</label><label class="choice"><input type="radio" name="q1" value="23">23 cm</label></fieldset><fieldset><legend>2. Pada segitiga siku-siku, sisi di depan sudut P memiliki panjang 5 cm dan sisi miring 13 cm. Berapa sin P?</legend><label class="choice"><input required type="radio" name="q2" value="12/13">12/13</label><label class="choice"><input type="radio" name="q2" value="5/13">5/13</label></fieldset><fieldset><legend>3. Dengan data pada soal kedua, berapa tan P?</legend><label class="choice"><input required type="radio" name="q3" value="5/12">5/12</label><label class="choice"><input type="radio" name="q3" value="12/5">12/5</label></fieldset><button>Periksa nilai</button></form><p id="exam-score" role="status"></p><a href="#beranda">Kembali ke Home</a></div></section><section hidden id="lkpd">
+    <p class="eyebrow">Teorema Pythagoras</p>
+    <h1>Lembar Kerja Peserta Didik</h1>
+    <div class="lkpd-actions">
+        <a class="btn" href="assets/LKPD.pdf" download>Unduh LKPD (PDF)</a>
+        <a href="assets/LKPD.pdf" target="_blank" rel="noopener">Buka PDF di tab baru</a>
+    </div>
+
+    <div class="lkpd-interactive-wrap">
+        <div class="lkpd-banner">
+            <h2>LEMBAR KERJA PESERTA DIDIK (LKPD)</h2>
+            <p>Teorema Pythagoras | SMPN 7 Maluku Tengah | Kelas VIII / 1</p>
+        </div>
+
+        <div class="lkpd-container">
+            <!-- Navigasi Tab -->
+            <div class="tabs">
+                <button type="button" class="tab-btn active" onclick="openTab(event, 'meeting1')">Pertemuan 1</button>
+                <button type="button" class="tab-btn" onclick="openTab(event, 'meeting2')">Pertemuan 2</button>
+                <button type="button" class="tab-btn" onclick="openTab(event, 'meeting3')">Pertemuan 3</button>
+            </div>
+
+            <!-- ================= PERTEMUAN 1 ================= -->
+            <div id="meeting1" class="tab-content active">
+                <div class="identity-box">
+                    <h3>Identitas Kelompok</h3>
+                    <label>Kelompok: <input type="text" placeholder="Masukkan nomor/nama kelompok"></label>
+                    <label>Anggota 1: <input type="text" placeholder="Nama Anggota 1"></label>
+                    <label>Anggota 2: <input type="text" placeholder="Nama Anggota 2"></label>
+                    <label>Anggota 3: <input type="text" placeholder="Nama Anggota 3"></label>
+                    <label>Anggota 4: <input type="text" placeholder="Nama Anggota 4"></label>
+                    <label>Anggota 5: <input type="text" placeholder="Nama Anggota 5"></label>
+                </div>
+
+                <div class="alert">
+                    <strong>Tujuan Pembelajaran:</strong>
+                    <ol>
+                        <li>Peserta didik dapat mengidentifikasi sisi-sisi pada segitiga siku-siku (sisi miring/hipotenusa, sisi siku-siku) dengan tepat.</li>
+                        <li>Peserta didik dapat membuktikan hubungan antara luas persegi pada sisi-sisi segitiga siku-siku.</li>
+                    </ol>
+                    <strong>Petunjuk:</strong> Berdoalah, bacalah dengan cermat, diskusikan bersama kelompok, dan tanyakan kepada guru jika ada yang belum dipahami.
+                </div>
+
+                <div class="card">
+                    <h4>Orientasi - Ayo Mencermati</h4>
+                    <p>Sebagai seorang siswa SMP yang faham akan masalah sampah di Indonesia, Anjar akan mendaur ulang sampah untuk dimanfaatkan bahan baku membuat rak gantung. Dia ingin membuat rak gantung tersebut untuk menaruh buku-buku dan barang-barang kecil lainnya di kamarnya.</p>
+                    <p>Menurut data dari Kementerian Lingkungan Hidup dan Kehutanan, Indonesia menghasilkan sekitar 64 juta ton sampah per tahun. Salah satu cara untuk mengurangi permasalahan tersebut yaitu dengan menerapkan <em>zero waste living</em>.</p>
+                    <p>Dalam membuat rak buku tersebut, Anjar sangat memperhatikan ukuran setiap komponen-komponennya. Namun saat melakukan pengukuran, dia kesulitan menentukan panjang salah satu bagian rak buku, yaitu <strong>sisi miring pada penyangga rak buku yang membentuk segitiga siku-siku</strong>.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Aplikasi - Ayo Mengamati (Masalah 1 &amp; 2)</h4>
+                    <p><strong>Masalah 1:</strong> Sebuah perahu berlayar dari timur ke barat sejauh 4 km. Jika perahu tersebut ingin ke tempat semula tanpa berputar balik, dapatkah kalian mengukur jarak dari tempat akhir ke tempat semula?</p>
+                    <p><strong>Masalah 2:</strong> Perhatikan gambar trapesium sama kaki di bawah ini.</p>
+                    
+                    <!-- SVG untuk Trapesium -->
+                    <div class="svg-container">
+                        <svg width="300" height="200" viewBox="0 0 300 200">
+                            <polygon points="50,180 250,180 180,40 120,40" fill="#e8f4f8" stroke="#2c3e50" stroke-width="2"/>
+                            <line x1="150" y1="40" x2="150" y2="180" stroke="red" stroke-width="2" stroke-dasharray="5,5"/>
+                            <line x1="120" y1="40" x2="120" y2="180" stroke="red" stroke-width="2" stroke-dasharray="5,5"/>
+                            <line x1="180" y1="40" x2="180" y2="180" stroke="red" stroke-width="2" stroke-dasharray="5,5"/>
+                            <!-- Label -->
+                            <text x="40" y="195" font-size="12">A</text>
+                            <text x="250" y="195" font-size="12">B</text>
+                            <text x="110" y="35" font-size="12">D</text>
+                            <text x="180" y="35" font-size="12">C</text>
+                            <text x="140" y="195" font-size="12">E</text>
+                            <text x="170" y="195" font-size="12">F</text>
+                            <text x="135" y="55" font-size="12">18 cm</text>
+                            <text x="70" y="110" font-size="12" transform="rotate(-30 70,110)">4 cm</text>
+                            <text x="215" y="110" font-size="12" transform="rotate(30 215,110)">4 cm</text>
+                            <text x="140" y="175" font-size="12">60 cm</text>
+                        </svg>
+                    </div>
+
+                    <p><strong>Konsep Teorema Pythagoras:</strong> "Pada Segitiga siku-siku, jumlah kuadrat panjang sisi-sisi lainnya, sama dengan kuadrat panjang sisi miring."</p>
+                    <p style="text-align: center; font-size: 1.2em; font-weight: bold;">\( c^2 = a^2 + b^2 \)</p>
+                    <p><em>Ingat! Sisi miring selalu dihadapkan sudut siku-siku.</em></p>
+                </div>
+
+                <div class="card">
+                    <h4>Aplikasi - Ayo Mencari</h4>
+                    <p>Jawablah pertanyaan-pertanyaan berikut dengan baik dan benar!</p>
+                    <ol>
+                        <li>Apa itu segitiga siku-siku?</li>
+                        <li>Apa yang kalian ketahui tentang Teorema Pythagoras?</li>
+                        <li>Apa syarat berlaku Teorema Pythagoras?</li>
+                        <li>Apa rumus dari Teorema Pythagoras?</li>
+                        <li>Tuliskanlah contoh pemanfaatan Teorema Pythagoras dalam kehidupan?</li>
+                        <li>Berdasarkan permasalahan "Rak Buku dari Bahan Bekas", di manakah penerapan konsep Teorema Pythagoras?</li>
+                    </ol>
+                    <textarea placeholder="Tuliskan jawaban kelompok Anda di sini..."></textarea>
+                </div>
+
+                <div class="card">
+                    <h4>Aplikasi - Ayo Berlatih</h4>
+                    <p><strong>Nomor 1:</strong> Lengkapi cara menyelesaikan permasalahan berikut. Ketingsian yang dapat dicapai ujung tangga bagian atas = DE. ABCD berbentuk trapesium sama kaki. Panjang AD = BC sehingga diperoleh:</p>
+                    <p>\( AE = BF = rac{1}{2}(AB - \dots) \)</p>
+                    <p>\( = rac{1}{2}(60 - \dots) \)</p>
+                    <p>\( = rac{1}{2} 	imes \dots \)</p>
+                    <p>\( = \dots 	ext{ cm} = \dots 	ext{ m} \)</p>
+                    <p>\( DE = \sqrt{AD^2 - AE^2} \)</p>
+                    <p>\( = \sqrt{4^2 - (\dots)^2} \)</p>
+                    <p>\( = \sqrt{16 - (\dots)} = \sqrt{\dots} \)</p>
+                    <p>\( = \dots \)</p>
+                    <textarea placeholder="Isi bagian yang kosong di sini..."></textarea>
+
+                    <hr>
+                    <p><strong>Nomor 2:</strong> Tentukan panjang hipotenusa segitiga di bawah ini.</p>
+                    <!-- SVG Segitiga -->
+                    <div class="svg-container">
+                        <svg width="200" height="200" viewBox="0 0 200 200">
+                            <polygon points="50,180 150,180 150,40" fill="#e8f4f8" stroke="#2c3e50" stroke-width="2"/>
+                            <rect x="135" y="165" width="15" height="15" fill="none" stroke="red" stroke-width="2"/>
+                            <text x="40" y="195" font-size="12">C</text>
+                            <text x="155" y="195" font-size="12">B</text>
+                            <text x="145" y="35" font-size="12">A</text>
+                            <text x="90" y="195" font-size="12">5 cm</text>
+                            <text x="160" y="110" font-size="12">12 cm</text>
+                        </svg>
+                    </div>
+                    <textarea placeholder="Jawaban Nomor 2..."></textarea>
+
+                    <hr>
+                    <p><strong>Nomor 3:</strong> Sebuah tiang tingginya 12 m berdiri tegak di atas tanah datar. Dari ujung atas tiang ditarik seutas tali ke sebuah patok pada tanah. Jika panjang tali 15 m, maka jarak patok dengan pangkal tiang bagian bawah adalah...</p>
+                    <textarea placeholder="Jawaban Nomor 3..."></textarea>
+                </div>
+
+                <div class="card">
+                    <h4>Refleksi : Kesimpulan</h4>
+                    <p>Setiap segitiga siku – siku berlaku \( c^2 = a^2 + b^2 \). Dengan sisi c adalah sisi depan sudut siku-siku (hipotenusa). Apabila panjang sisi hipotenusa diketahui. Maka berdasarkan rumus Pythagoras diperoleh:</p>
+                    <p>\( a^2 = \dots \)</p>
+                    <p>\( b^2 = \dots \)</p>
+                    <textarea placeholder="Tuliskan kesimpulan Anda..."></textarea>
+                </div>
+            </div>
+
+            <!-- ================= PERTEMUAN 2 ================= -->
+            <div id="meeting2" class="tab-content">
+                <div class="identity-box">
+                    <h3>Identitas Kelompok</h3>
+                    <label>Kelompok: <input type="text" placeholder="Masukkan nomor/nama kelompok"></label>
+                    <label>Anggota 1: <input type="text" placeholder="Nama Anggota 1"></label>
+                    <label>Anggota 2: <input type="text" placeholder="Nama Anggota 2"></label>
+                    <label>Anggota 3: <input type="text" placeholder="Nama Anggota 3"></label>
+                </div>
+
+                <div class="alert">
+                    <strong>Tujuan Pembelajaran:</strong>
+                    <ol>
+                        <li>Peserta didik dapat mengidentifikasi bilangan-bilangan yang termasuk tripel Pythagoras.</li>
+                        <li>Peserta didik dapat menggunakan teorema Pythagoras untuk mengidentifikasi kebalikan dari teorema Pythagoras.</li>
+                        <li>Peserta didik dapat menggunakan tripel Pythagoras untuk menentukan panjang sisi yang tidak diketahui.</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h4>Orientasi - Ayo Mencermati</h4>
+                    <p>Kita menguji tripel Pythagoras dengan menguadratkan panjang hipotenusa, yakni \( c^2 \), kemudian menghitung \( a^2 + b^2 \). Jika kedua penghitungan tersebut memiliki nilai yang sama, maka ketiga bilangan tersebut adalah tripel Pythagoras.</p>
+                    <p>Bilangan 3, 4, dan 5 membentuk tripel Pythagoras karena \( 3^2 + 4^2 = 25 \) dan \( 5^2 = 25 \). Jika kita mengalikan ketiga bilangan tersebut dengan bilangan lain, tiga bilangan yang baru juga akan membentuk tripel Pythagoras. Misalnya, jika kita mengalikan 3, 4 dan 5 dengan 5, kita mendapatkan 15, 20, dan 25.</p>
+                    <p><strong>Kebalikan Teorema Pythagoras:</strong> Dalam \( 	riangle ABC \) dinyatakan dengan \( c^2 = a^2 + b^2 \) maka \( ngle C = 90^\circ \) atau \( ngle C \) siku-siku. Jika a, b, c merupakan bilangan asli maka a, b dan c disebut <strong>Tripel Pythagoras</strong>.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Aplikasi - Ayo Lengkapi</h4>
+                    <p>Diskusikanlah permasalahan berikut bersama kelompokmu. Perhatikan gambar segitiga di bawah ini (Bayangkan gambar segitiga pada LKPD).</p>
+                    <p>Misalkan \( a = \) panjang sisi terpendek, \( b = \) panjang sisi sedang, dan \( c = \) panjang sisi terpanjang. Berdasarkan gambar, lengkapilah tabel berikut.</p>
+                    
+                    <div class="lkpd-table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>No. Gambar</th>
+                                    <th>Jenis Segitiga (Siku-siku/Lancip/Tumpul)</th>
+                                    <th>Nilai \( a^2 \)</th>
+                                    <th>Nilai \( b^2 \)</th>
+                                    <th>Nilai \( c^2 \)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>(i) Sisi: 4, 5, 6</td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                </tr>
+                                <tr>
+                                    <td>(ii) Sisi: 4, 7, 8</td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                </tr>
+                                <tr>
+                                    <td>(iii) Sisi: 7, 24, 25</td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                </tr>
+                                <tr>
+                                    <td>(iv) Sisi: 3, 4, 5</td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                </tr>
+                                <tr>
+                                    <td>(v) Sisi: 4, 8, 5</td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                </tr>
+                                <tr>
+                                    <td>(vi) Sisi: 3, 6, 5</td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                    <td><input type="text" style="width: 100%;"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p><strong>Pertanyaan:</strong></p>
+                    <ol>
+                        <li>Bagaimana hubungan antara \( a^2, b^2 \), dan \( c^2 \) pada segitiga siku-siku?</li>
+                        <li>Bagaimana hubungan antara \( a^2, b^2 \), dan \( c^2 \) pada segitiga lancip?</li>
+                        <li>Bagaimana hubungan antara \( a^2, b^2 \), dan \( c^2 \) pada segitiga tumpul?</li>
+                    </ol>
+                    <textarea placeholder="Jawaban Anda..."></textarea>
+                </div>
+
+                <div class="card">
+                    <h4>Aplikasi - Ayo Berlatih</h4>
+                    <p><strong>Nomor 1:</strong> Apakah 7, 24, dan 25 adalah merupakan ukuran segitiga siku-siku?</p>
+                    <textarea placeholder="Jawaban Nomor 1..."></textarea>
+
+                    <hr>
+                    <div style="background: #f9f9f9; padding: 15px; border-radius: 5px; margin-top: 15px;">
+                        <p><strong>Info Penting: Menentukan Bilangan Tripel Pythagoras</strong></p>
+                        <p>Misalkan bilangan asli \( a, b, \) dan \( c \) merupakan panjang sisi-sisi segitiga siku-siku dengan \( a = \) panjang sisi terpendek, \( b = \) panjang sisi sedang dan \( c = \) panjang sisi miring/hipotenusa.</p>
+                        <p>Untuk \( a \) bilangan ganjil maka \( b = rac{a^2 - 1}{2} \) dan \( c^2 = a^2 + b^2 \)</p>
+                        <p>Untuk \( a \) bilangan genap maka \( b = rac{a^2 - 4}{4} \) dan \( c^2 = a^2 + b^2 \)</p>
+                    </div>
+
+                    <hr>
+                    <p><strong>Nomor 2:</strong> Tujuan dipasangkan kawat bubut pada suatu tiang telepon adalah untuk menopangnya. Kawat bubut dipasang pada tiang telepon setinggi 8 meter dari tanah.</p>
+                    <p>a. Jelaskan cara yang akan kalian lakukan untuk menentukan panjang kawat bubut tanpa mengukur langsung kawat tersebut.</p>
+                    <p>b. Tentukan panjang kawat jika jarak antara kawat dan tiang pada tanah adalah 6 meter.</p>
+                    <textarea placeholder="Jawaban Nomor 2..."></textarea>
+
+                    <hr>
+                    <p><strong>Nomor 3:</strong> Riski bersepeda dari rumahnya ke arah selatan sejauh 4 km. Kemudian belok ke arah timur 3 km, lalu berhenti, berapakah jarak riski saat ini dengan rumahnya sekarang?</p>
+                    <textarea placeholder="Jawaban Nomor 3..."></textarea>
+                </div>
+
+                <div class="card">
+                    <h4>Refleksi : Kesimpulan</h4>
+                    <textarea placeholder="Tuliskan refleksi kesimpulan kalian di sini..."></textarea>
+                </div>
+            </div>
+
+            <!-- ================= PERTEMUAN 3 ================= -->
+            <div id="meeting3" class="tab-content">
+                <div class="identity-box">
+                    <h3>Identitas Kelompok</h3>
+                    <label>Kelompok: <input type="text" placeholder="Masukkan nomor/nama kelompok"></label>
+                    <label>Anggota 1: <input type="text" placeholder="Nama Anggota 1"></label>
+                    <label>Anggota 2: <input type="text" placeholder="Nama Anggota 2"></label>
+                    <label>Anggota 3: <input type="text" placeholder="Nama Anggota 3"></label>
+                </div>
+
+                <div class="alert">
+                    <strong>Tujuan Pembelajaran:</strong>
+                    <ol>
+                        <li>Peserta didik dapat mengidentifikasi ciri segitiga siku-siku sama kaki dan segitiga siku-siku dengan benar.</li>
+                        <li>Peserta didik dapat menentukan perbandingan panjang sisi-sisi pada segitiga istimewa tersebut, dan menggunakannya untuk menyelesaikan masalah terkait.</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h4>Orientasi - Ayo Mencermati</h4>
+                    <p>Tono melihat puncak sebuah pohon kelapa dengan sudut elevasi \( 30^\circ \) (perhatikan gambar ilustrasi). Berapa perkiraan tinggi pohon?</p>
+                    <p>Permasalahan tersebut dapat diselesaikan dengan menggunakan konsep segitiga istimewa. Apakah segitiga istimewa?</p>
+                    
+                    <!-- SVG Ilustrasi Tono -->
+                    <div class="svg-container">
+                        <svg width="300" height="200" viewBox="0 0 300 200">
+                            <!-- Tanah -->
+                            <line x1="20" y1="180" x2="280" y2="180" stroke="black" stroke-width="2"/>
+                            <!-- Pohon -->
+                            <line x1="250" y1="180" x2="250" y2="50" stroke="green" stroke-width="4"/>
+                            <circle cx="250" cy="40" r="20" fill="green" opacity="0.6"/>
+                            <!-- Tono -->
+                            <line x1="50" y1="180" x2="50" y2="120" stroke="black" stroke-width="3"/> <!-- Badan -->
+                            <circle cx="50" cy="110" r="10" fill="black"/> <!-- Kepala -->
+                            <!-- Garis Pandang -->
+                            <line x1="60" y1="120" x2="250" y2="50" stroke="blue" stroke-dasharray="5,5" stroke-width="2"/>
+                            <!-- Sudut Elevasi -->
+                            <path d="M 80 120 Q 100 120 110 100" fill="none" stroke="red" stroke-width="2"/>
+                            <text x="90" y="115" font-size="12" fill="red">30°</text>
+                            <!-- Label Tinggi -->
+                            <text x="30" y="150" font-size="12">1,6 m</text>
+                            <!-- Label Jarak -->
+                            <text x="140" y="195" font-size="12">6 m</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4>Orientasi - Ayo Melengkapi</h4>
+                    <p>Perhatikan kembali gambar Tono di atas. Lengkapilah cara penyelesaian permasalahan tersebut berikut ini.</p>
+                    <ul>
+                        <li>\( AE = \) tinggi tono</li>
+                        <li>\( AB = \) jarak tono dari pohon</li>
+                        <li>\( BD = \) tinggi pohon</li>
+                        <li>\( BD = BC + CD \)</li>
+                        <li>\( BC = AE = 1,6 \) m</li>
+                    </ul>
+                    <p>Panjang CD ditentukan dengan cara berikut:</p>
+                    <p>Segitiga CDE siku-siku, \( ngle ECD = 90^\circ, ngle CED = 30^\circ, ngle EDC = 60^\circ \). Perbandingan sisi-sisi pada \( 	riangle CDE \), yaitu \( ED:CD:EC = 2 : 1 : \sqrt{3} \).</p>
+                    
+                    <p>Diketahui panjang \( EC = AB = 6 \) cm, sehingga,</p>
+                    <p>\( CD : EC = \dots : \sqrt{3} \)</p>
+                    <p>\( rac{CD}{6} = rac{\dots}{\sqrt{3}} \)</p>
+                    <p>\( CD\sqrt{3} = 6 	imes \dots \)</p>
+                    <p>\( CD = rac{6}{\sqrt{3}} = rac{6}{\sqrt{3}} 	imes rac{\sqrt{3}}{\sqrt{3}} = rac{\dots \sqrt{3}}{3} \)</p>
+                    <p>\( = \dots \sqrt{3} \)</p>
+                    <p>\( = \dots 	imes 1,73 = \dots \) (hasil akar \( \sqrt{3} \) dibulatkan sampai 2 desimal)</p>
+                    <br>
+                    <p>\( BD = BC + CD = 1,6 + \dots = \dots \)</p>
+                    <p>Jadi, perkiraan tinggi pohon ... meter.</p>
+                    
+                    <textarea placeholder="Isi bagian yang kosong di sini..."></textarea>
+                </div>
+            </div>
+
+            <!-- Tombol Cetak -->
+            <button type="button" class="btn-print" onclick="window.print()">🖨️ Cetak / Simpan PDF</button>
+        </div>
+    </div>
+
+    <a href="#beranda">Kembali ke Home</a>
+</section></main></div><footer>Math Creative <span>Matematika SMP · Kelas VIII</span></footer></body></html>
